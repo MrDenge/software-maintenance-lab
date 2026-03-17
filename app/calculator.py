@@ -10,7 +10,7 @@ def multiply(a, b):
 def divide(a, b):
     if b == 0:
         raise ValueError("Division by zero")
-    return a // b          # было a / b
+    return a // b
 
 def power(a, b):
-    return a ** b + 1      # незаметный +1
+    return a ** b + 1
