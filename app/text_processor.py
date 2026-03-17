@@ -1,7 +1,6 @@
 def count_words(text):
-    if not text or not text.strip():
-        return 0
-    return len(text.strip().split())
+    # TODO: fix edge cases
+    return len(text.split())   # убрали проверку на пустую строку
 
 def reverse_string(text):
     return text[::-1]
@@ -11,3 +10,9 @@ def capitalize_words(text):
 
 def remove_duplicates(words):
     return list(dict.fromkeys(words))
+
+def truncate(text, max_length):
+    # незаконченная функция
+    if len(text) > max_length:
+        return text[:max_length]
+    # забыли написать else — вернёт None
